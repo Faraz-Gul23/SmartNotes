@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartNotes - Pakistani Educational Blog</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-book-open" style="color: #1a73e8; font-size: 2rem;"></i>
+                <span class="logo-text">SmartNotes</span>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">Subjects</a></li>
+                <li><a href="#" class="nav-link">Exam Prep</a></li>
+                <li><a href="#" class="nav-link">Study Tips</a></li>
+                <li><a href="#" class="nav-link">Resources</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+            </ul>
+
+            <div class="search-bar">
+                <input type="text" class="search-input" placeholder="Search...">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero / Featured Post Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content fade-in">
+                <h1>Excel in Your Studies with SmartNotes</h1>
+                <p>Your ultimate resource for Matric, Intermediate, and University level exam preparation. Comprehensive
+                    notes, past papers, and study guides for Pakistani students.</p>
+                <a href="#" class="btn">Explore Resources</a>
+            </div>
+            <div class="hero-image slide-in">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=500"
+                    alt="Students studying together">
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container main-container">
+        <!-- Blog Posts Grid -->
+        <main>
+            <h2 class="section-title">Latest Educational Resources</h2>
+            <div class="posts-grid">
+                <!-- Post 1 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&q=80&w=500"
+                        alt="Mathematics" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">Complete Mathematics Notes for Class 9-10</h3>
+                        <p class="post-excerpt">Comprehensive guide covering all chapters of Punjab Board Mathematics
+                            curriculum with solved examples.</p>
+                        <div class="post-meta">
+                            <span>Mathematics</span>
+                            <span>May 15, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=500"
+                        alt="Physics" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">Physics Practical Guide for FSC Part 1</h3>
+                        <p class="post-excerpt">Step-by-step instructions for all Physics practicals with diagrams and
+                            result interpretation.</p>
+                        <div class="post-meta">
+                            <span>Physics</span>
+                            <span>April 28, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=500"
+                        alt="English" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">English Grammar Rules for MDCAT</h3>
+                        <p class="post-excerpt">Essential grammar concepts and practice exercises for medical college
+                            admission test preparation.</p>
+                        <div class="post-meta">
+                            <span>English</span>
+                            <span>June 5, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Post 4 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1581094288338-231b058b38b8?auto=format&fit=crop&q=80&w=500"
+                        alt="Chemistry" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">Organic Chemistry Short Notes for Class 12</h3>
+                        <p class="post-excerpt">Quick revision notes covering all important reactions and concepts for
+                            board exams.</p>
+                        <div class="post-meta">
+                            <span>Chemistry</span>
+                            <span>May 30, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Post 5 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1581093458797-7dbeca7a7ed4?auto=format&fit=crop&q=80&w=500"
+                        alt="Computer Science" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">Computer Science Past Papers Solution</h3>
+                        <p class="post-excerpt">Solved past papers of major Punjab Boards with detailed explanations
+                            from 2018-2023.</p>
+                        <div class="post-meta">
+                            <span>Computer Science</span>
+                            <span>June 12, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+
+                <!-- Post 6 -->
+                <article class="post-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1581093458797-7dbeca7a7ed4?auto=format&fit=crop&q=80&w=500"
+                        alt="Study Tips" class="post-image">
+                    <div class="post-content">
+                        <h3 class="post-title">Effective Time Management for Students</h3>
+                        <p class="post-excerpt">Learn how to create study schedules that maximize productivity and
+                            minimize stress during exams.</p>
+                        <div class="post-meta">
+                            <span>Study Tips</span>
+                            <span>June 8, 2023</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sticky-sidebar">
+                <!-- Categories Widget -->
+                <div class="sidebar-widget slide-in">
+                    <h3 class="widget-title">Categories</h3>
+                    <ul class="categories-list">
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Mathematics</span>
+                                <span class="category-count">24</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Physics</span>
+                                <span class="category-count">18</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Chemistry</span>
+                                <span class="category-count">15</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Biology</span>
+                                <span class="category-count">22</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Computer Science</span>
+                                <span class="category-count">12</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>English</span>
+                                <span class="category-count">9</span>
+                            </a>
+                        </li>
+                        <li class="category-item">
+                            <a href="#" class="category-link">
+                                <span>Urdu</span>
+                                <span class="category-count">7</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Recent Posts Widget -->
+                <div class="sidebar-widget slide-in">
+                    <h3 class="widget-title">Recent Posts</h3>
+                    <div class="recent-post">
+                        <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&q=80&w=100"
+                            alt="Recent post" class="recent-post-img">
+                        <div class="recent-post-content">
+                            <h4>Calculus Short Notes for Part 2</h4>
+                            <span class="recent-post-date">June 10, 2023</span>
+                        </div>
+                    </div>
+                    <div class="recent-post">
+                        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=100"
+                            alt="Recent post" class="recent-post-img">
+                        <div class="recent-post-content">
+                            <h4>Wave Motion Concepts Explained</h4>
+                            <span class="recent-post-date">June 5, 2023</span>
+                        </div>
+                    </div>
+                    <div class="recent-post">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&q=80&w=100"
+                            alt="Recent post" class="recent-post-img">
+                        <div class="recent-post-content">
+                            <h4>MDCAT English Preparation Guide</h4>
+                            <span class="recent-post-date">May 28, 2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search Widget -->
+                <div class="sidebar-widget slide-in">
+                    <h3 class="widget-title">Search</h3>
+                    <div class="search-bar">
+                        <input type="text" class="search-input" placeholder="Search notes...">
+                        <button class="search-btn">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Social Links Widget -->
+                <div class="sidebar-widget slide-in">
+                    <h3 class="widget-title">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-widget">
+                    <h3>About SmartNotes</h3>
+                    <p>SmartNotes provides high-quality educational resources for Pakistani students from Matric to
+                        University level. Our mission is to make quality education accessible to all.</p>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Subjects</a></li>
+                        <li><a href="#">Past Papers</a></li>
+                        <li><a href="#">Study Guides</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Exam Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Matric Notes</a></li>
+                        <li><a href="#">FSC Notes</a></li>
+                        <li><a href="#">MDCAT Preparation</a></li>
+                        <li><a href="#">ECAT Notes</a></li>
+                        <li><a href="#">University Resources</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-widget">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@smartnotes.pk</li>
+                        <li><i class="fas fa-phone"></i> +92 300 1234567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2023 SmartNotes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
